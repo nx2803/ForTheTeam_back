@@ -12,6 +12,5 @@ async function bootstrap() {
 
   await app.listen(process.env.PORT ?? 3001);
   console.log(`Application is running on: http://localhost:3001`);
-  console.log('DB URL =>', process.env.DATABASE_URL);
 }
 bootstrap();
