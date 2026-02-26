@@ -5,6 +5,9 @@ import { AppService } from './app.service';
 import { PrismaModule } from './prisma/prisma.module';
 import { AuthModule } from './auth/auth.module';
 import { TeamsModule } from './teams/teams.module';
+import { PandaScoreModule } from './modules/pandascore/pandascore.module';
+import { FootballModule } from './modules/football/football.module';
+import { EspnModule } from './modules/espn/espn.module';
 
 @Module({
   imports: [
@@ -14,6 +17,9 @@ import { TeamsModule } from './teams/teams.module';
     PrismaModule,
     AuthModule,
     TeamsModule,
+    PandaScoreModule,
+    FootballModule,
+    EspnModule,
   ],
   controllers: [AppController],
   providers: [AppService],
